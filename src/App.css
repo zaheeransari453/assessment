@@ -1,0 +1,80 @@
+/* Light Theme */
+:root {
+  --bg: #e2e7ee;
+  --card: #ffffff;
+  --text: #111;
+  --border: #e0e0e0;
+  --sidebarBg: #fff;
+  --chatBoxBg: #fff;
+  --rightPanelBg:#fff;
+  --welcome: #fff;
+}
+/* Dark Theme */
+[data-theme="dark"] {
+  --bg: radial-gradient(circle at top, #2b1f4a, #0f0b1f);
+  --card: #161b22;
+  --text: #f0f0f0;
+  --border: #30363d;
+  --sidebarBg: linear-gradient(180deg,
+    #0A0221 0%,
+    #321e57 50%,
+    #0A0221 100%
+  );
+  --chatBoxBg: #281756;
+  --rightPanelBg: linear-gradient(180deg, #2b1b5a, #1a103f);
+  --welcome: #0E032F;
+}
+
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.sidebar {
+  background: var(--sidebarBg);
+  color: var(--text);
+}
+.chat-box{
+  background: var(--chatBoxBg);
+  color: var(--text);
+}
+.dark-switch .label-text{
+  color: var(--text);
+}
+
+.welcome-card{
+  background: var(--welcome);
+  color: var(--text);
+}
+.chart-card{
+   background: var(--welcome);
+  color: var(--text);
+}
+.right-panel {
+  background: var(--rightPanelBg);
+  color: var(--text);
+}
+.profile-card img{
+  fill: var(--text);
+}
+.header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.main-content .heading{
+  color: var(--text);
+}
+
+.dashboard {
+  background: var(--bg);
+}
+.content-wraper{
+  gap: 35px;
+}
